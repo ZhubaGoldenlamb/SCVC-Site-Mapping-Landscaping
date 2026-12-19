@@ -1,62 +1,75 @@
 # Southern California Vipassana Center
 ## Utility Mapping, Landscape Planning & Installation
 
-Volunteer work connecting **GPS utility mapping and landscape planning**
-with hands-on installation at the **Southern California Vipassana Center
-in Joshua Tree, California**.
+Connecting **GPS utility mapping and landscape planning** with hands-on installation at the **Southern California Vipassana Center in Joshua Tree, California**.
 
 **Role:** Volunteer — landscaping, mapping, and installation  
 **Dates:** April 2020–April 2021
 
 ## Project Overview
 
-Contributed to the landscaping and site improvements associated with a
-**$750,000 parking-lot development**.
+Contributed to the landscaping and site improvements associated with a **$750,000 parking-lot development**. My work connected utility mapping, landscape design, purchasing, irrigation installation, and volunteer coordination.
 
-My responsibilities connected field mapping, landscape design, plant
-purchasing, irrigation installation, and volunteer coordination.
+The $750,000 figure represents the overall development—not a budget I personally managed.
 
-The $750,000 figure represents the overall development—not a budget
-I personally managed.
+---
+
+## Mapping Utilities During Installation
+
+<img src="./scvc-mapping-equipment.jpg" width="500" alt="Field cart carrying a Juniper Systems GPS unit, tablet, irrigation supplies, and landscaping tools">
+
+Used a **Juniper Systems GPS unit and tablet running Uinta mapping software** to document utility locations during installation.
+
+Mapping equipment traveled alongside irrigation supplies and landscaping tools, connecting digital records with ongoing fieldwork. This gave me practical experience collecting location information while participating in the work being documented.
+
+## Preparing the Site
+
+<img src="./scvc-site-grading.jpg" width="700" alt="Zhuba operating a tractor to assist with site preparation">
+
+Operated a tractor to help level site roads during grading and preparation for concrete placement.
+
+Working on site preparation helped me understand how existing conditions, equipment access, and the sequence of field activities affect installation work.
+
+## Planning and Installing the Landscape
+
+<img src="./scvc-landscaping.jpg" width="800" alt="Zhuba working on desert landscape installation at Southern California Vipassana Center">
+
+Designed the landscape plan and selected and purchased **$7,000 in plants**. My involvement continued through installation: planting desert vegetation, planting and staking a mesquite tree, and installing irrigation.
+
+I also installed **800 feet of irrigation lines** and pathway lighting, supervised planting events, and coordinated volunteer activities.
+
+---
 
 ## My Contributions
 
-### Utility Mapping
+| Area | Work performed |
+| --- | --- |
+| **Utility mapping** | Collected utility locations using GPS and Uinta mapping software during installation. |
+| **Site preparation** | Operated a tractor to assist with leveling and grading preparation. |
+| **Landscape planning** | Designed the landscape plan and selected plants. |
+| **Purchasing** | Selected and purchased $7,000 in plants. |
+| **Installation** | Planted vegetation, staked a mesquite tree, and installed irrigation lines and pathway lighting. |
+| **Coordination** | Supervised planting events and coordinated volunteers. |
 
-- Used a **Juniper Systems GPS unit and mapping software** to map utilities.
-- Collected location information to support site planning and coordination.
+## Connecting Technical Work with Field Experience
 
-### Landscape Planning & Purchasing
+This project brought together **mapping, planning, purchasing, and physical installation**.
 
-- Designed the landscape plan.
-- Selected and purchased **$7,000 in plants**.
-
-### Installation & Field Coordination
-
-- Installed **800 feet of irrigation lines** and pathway lighting.
-- Supervised planting events and coordinated volunteer activities.
-- Helped carry the landscape work from planning through installation.
-
-## Connecting Mapping with Fieldwork
-
-This project gave me practical experience using location information
-alongside physical site conditions and installation needs.
-
-It also strengthened my ability to coordinate people, materials, and
-tasks while following work through to completion.
+Participating in both the documentation and the fieldwork strengthened my understanding of how useful site records support practical decisions—and how field conditions inform the information worth collecting.
 
 ## Tools & Methods
 
-- Juniper Systems GPS unit and mapping software
+- **Juniper Systems GPS unit and tablet**
+- **Uinta mapping software**
 - Landscape planning and plant selection
-- Purchasing and material coordination
 - Irrigation and pathway-lighting installation
-- Volunteer coordination
+- Tractor operation for grading support
+- Purchasing and volunteer coordination
 
-## Project Materials
+## Responsible Sharing
 
-Selected photographs, maps, and planning materials will be added
-where permission allows.
+Photographs illustrate my participation in the project. Detailed utility maps and other sensitive site information are not published without authorization.
 
-Utility maps and other sensitive site information are not published
-without authorization.
+---
+
+[Return to my GitHub profile](https://github.com/ZhubaGoldenlamb)
